@@ -1,0 +1,7 @@
+orig_name: msg.txt
+size: 771
+sha256: 11934c994dac48d4e1070c8aab3a089db5b421ebe4a8feff02d82393aa235272
+sender: chuanqi
+receiver: jingcheng
+sent_utc: 2026-12-20T20:59:12.857279
+parts: 1
